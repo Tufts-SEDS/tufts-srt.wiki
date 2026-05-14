@@ -8,4 +8,4 @@ It was purchased in 2023 from TheServerStore. In 2025, an NVIDIA Quadro 600 (yes
 
 The server is running Ubuntu 24.04.1 LTS (Desktop).
 
-We have a DHCP reservation for IP 130.64.84.201 on the Tufts-Secure network.
+We have a DHCP reservation for IP 130.64.84.201 on the Tufts-Secure network. The MAC address is `44:A8:42:24:A8:D8`. SSH is enabled by default.
