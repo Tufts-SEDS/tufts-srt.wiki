@@ -1,1 +1,0 @@
-Setting up and using the Ettus B210 SDR
