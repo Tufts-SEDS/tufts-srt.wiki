@@ -1,1 +1,0 @@
-Future plans and potential upgrade projects
